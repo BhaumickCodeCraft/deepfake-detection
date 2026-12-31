@@ -1,0 +1,5 @@
+faces/
+splits/
+*.pt
+*.mp4
+__pycache__/
